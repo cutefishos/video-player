@@ -1,0 +1,662 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-video-player\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-13 16:33+0800\n"
+"PO-Revision-Date: 2026-11-29 22:22+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/player.cpp
+msgid "mpv could not be started"
+msgstr "mpv kan niet worden gestart"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing a video"
+msgstr "Een video afspelen"
+
+#: src/sleepinhibitor.cpp src/views/dialogs.cpp src/views/mainwindow.cpp
+#: cutefish-video-player.desktop
+msgid "Video Player"
+msgstr "Videospeler"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing audio"
+msgstr "Audio afspelen"
+
+#. TRANSLATORS: a track's own title, then its language.
+#: src/tracks.cpp
+#, python-brace-format
+msgid "{title} ({language})"
+msgstr "{title} ({language})"
+
+#: src/tracks.cpp
+#, python-brace-format
+msgid "Track {number}"
+msgstr "Track {number}"
+
+#: src/views/controlbar.cpp
+msgid "Unmute"
+msgstr "Geluid aan"
+
+#: src/views/controlbar.cpp src/views/dialogs.cpp
+msgid "Mute"
+msgstr "Geluid uit"
+
+#: src/views/controlbar.cpp
+msgid "Back 10 Seconds"
+msgstr "10 seconden terug"
+
+#: src/views/controlbar.cpp
+msgid "Forward 10 Seconds"
+msgstr "10 seconden vooruit"
+
+#: src/views/controlbar.cpp
+msgid "Playlist, Tracks and Playback"
+msgstr "Afspeellijst, tracks en afspelen"
+
+#: src/views/controlbar.cpp
+msgid "Play Again"
+msgstr "Opnieuw afspelen"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Play"
+msgstr "Afspelen"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Pause"
+msgstr "Pauzeren"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Schermvullend verlaten"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Full Screen"
+msgstr "Schermvullend"
+
+#: src/views/dialogs.cpp
+msgid "Open URL"
+msgstr "URL openen"
+
+#: src/views/dialogs.cpp
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: src/views/dialogs.cpp
+msgid "Open"
+msgstr "Openen"
+
+#: src/views/dialogs.cpp
+msgid "Plays videos with subtitles and playlists."
+msgstr "Speelt video's af met ondertitels en afspeellijsten."
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Media Info"
+msgstr "Media-info"
+
+#. TRANSLATORS: a bit rate in kilobits per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} kb/s"
+msgstr "{rate} kb/s"
+
+#: src/views/dialogs.cpp
+msgid "Location"
+msgstr "Locatie"
+
+#: src/views/dialogs.cpp
+msgid "Format"
+msgstr "Indeling"
+
+#: src/views/dialogs.cpp
+msgid "Size"
+msgstr "Grootte"
+
+#: src/views/dialogs.cpp
+msgid "Duration"
+msgstr "Duur"
+
+#: src/views/dialogs.cpp
+msgid "Video"
+msgstr "Video"
+
+#: src/views/dialogs.cpp
+msgid "Codec"
+msgstr "Codec"
+
+#: src/views/dialogs.cpp
+msgid "Resolution"
+msgstr "Resolutie"
+
+#. TRANSLATORS: a picture's width and height in pixels.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{width} × {height}"
+msgstr "{width} × {height}"
+
+#: src/views/dialogs.cpp
+msgid "Frame rate"
+msgstr "Framesnelheid"
+
+#. TRANSLATORS: a frame rate in frames per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} fps"
+msgstr "{rate} fps"
+
+#: src/views/dialogs.cpp
+msgid "Bit rate"
+msgstr "Bitsnelheid"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Audio"
+msgstr "Audio"
+
+#: src/views/dialogs.cpp
+msgid "Channels"
+msgstr "Kanalen"
+
+#: src/views/dialogs.cpp
+msgid "Sample rate"
+msgstr "Samplefrequentie"
+
+#. TRANSLATORS: a sample rate in hertz.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: src/views/dialogs.cpp
+msgid "Settings"
+msgstr "Instellingen"
+
+#. TRANSLATORS: follow the language the desktop is shown in.
+#: src/views/dialogs.cpp
+msgid "Display Language"
+msgstr "Weergavetaal"
+
+#: src/views/dialogs.cpp
+msgid "Small"
+msgstr "Klein"
+
+#: src/views/dialogs.cpp
+msgid "Medium"
+msgstr "Middel"
+
+#: src/views/dialogs.cpp
+msgid "Large"
+msgstr "Groot"
+
+#: src/views/dialogs.cpp
+msgid "Extra Large"
+msgstr "Extra groot"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playback"
+msgstr "Afspelen"
+
+#: src/views/dialogs.cpp
+msgid "Resume where you left off"
+msgstr "Doorgaan waar je was gebleven"
+
+#: src/views/dialogs.cpp
+msgid "Play the other videos in the folder"
+msgstr "De andere video's in de map afspelen"
+
+#: src/views/dialogs.cpp
+msgid "Audio language"
+msgstr "Audiotaal"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Subtitles"
+msgstr "Ondertitels"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle language"
+msgstr "Ondertiteltaal"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle size"
+msgstr "Ondertitelgrootte"
+
+#: src/views/dialogs.cpp
+msgid "Screenshots"
+msgstr "Schermafbeeldingen"
+
+#: src/views/dialogs.cpp
+msgid "Save to"
+msgstr "Bewaren in"
+
+#: src/views/dialogs.cpp
+msgid "Change…"
+msgstr "Wijzigen…"
+
+#: src/views/dialogs.cpp
+msgid "Save Screenshots To"
+msgstr "Schermafbeeldingen bewaren in"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Keyboard Shortcuts"
+msgstr "Sneltoetsen"
+
+#: src/views/dialogs.cpp
+msgid "Play or pause"
+msgstr "Afspelen of pauzeren"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 5 seconds"
+msgstr "5 seconden terug of vooruit"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 30 seconds"
+msgstr "30 seconden terug of vooruit"
+
+#: src/views/dialogs.cpp
+msgid "Go to the start or the end"
+msgstr "Naar het begin of het einde"
+
+#: src/views/dialogs.cpp
+msgid "Slower, faster, normal speed"
+msgstr "Langzamer, sneller, normale snelheid"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next frame"
+msgstr "Vorig of volgend frame"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next chapter"
+msgstr "Vorig of volgend hoofdstuk"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next file"
+msgstr "Vorig of volgend bestand"
+
+#: src/views/dialogs.cpp
+msgid "Sound and Subtitles"
+msgstr "Geluid en ondertitels"
+
+#: src/views/dialogs.cpp
+msgid "Volume up or down"
+msgstr "Volume omhoog of omlaag"
+
+#: src/views/dialogs.cpp
+msgid "Next audio track"
+msgstr "Volgende audiotrack"
+
+#: src/views/dialogs.cpp
+msgid "Next or previous subtitle"
+msgstr "Volgende of vorige ondertitel"
+
+#: src/views/dialogs.cpp
+msgid "Show or hide subtitles"
+msgstr "Ondertitels tonen of verbergen"
+
+#: src/views/dialogs.cpp
+msgid "Subtitles earlier or later"
+msgstr "Ondertitels eerder of later"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Window"
+msgstr "Venster"
+
+#: src/views/dialogs.cpp
+msgid "Full screen"
+msgstr "Schermvullend"
+
+#. TRANSLATORS: key names stay as they are.
+#: src/views/dialogs.cpp
+msgid "F, F11, double-click"
+msgstr "F, F11, dubbelklikken"
+
+#: src/views/dialogs.cpp
+msgid "Leave full screen"
+msgstr "Schermvullend verlaten"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playlist"
+msgstr "Afspeellijst"
+
+#: src/views/dialogs.cpp
+msgid "Open a file"
+msgstr "Een bestand openen"
+
+#: src/views/dialogs.cpp
+msgid "Open a URL"
+msgstr "Een URL openen"
+
+#: src/views/dialogs.cpp
+msgid "Take a screenshot"
+msgstr "Een schermafbeelding maken"
+
+#: src/views/dialogs.cpp
+msgid "Media info"
+msgstr "Media-info"
+
+#: src/views/dialogs.cpp
+msgid "Keyboard shortcuts"
+msgstr "Sneltoetsen"
+
+#: src/views/dialogs.cpp
+msgid "Close"
+msgstr "Sluiten"
+
+#: src/views/mainwindow.cpp
+msgid "Drop to Play"
+msgstr "Neerzetten om af te spelen"
+
+#: src/views/mainwindow.cpp
+msgid "Screenshot saved"
+msgstr "Schermafbeelding bewaard"
+
+#: src/views/mainwindow.cpp
+msgid "Show"
+msgstr "Tonen"
+
+#: src/views/mainwindow.cpp
+msgid "Could not save the screenshot"
+msgstr "Kan de schermafbeelding niet bewaren"
+
+#: src/views/mainwindow.cpp
+msgid "Could not open the subtitle file"
+msgstr "Kan het ondertitelbestand niet openen"
+
+#. TRANSLATORS: a file's name, then why it could not be played.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{name} — {error}"
+msgstr "{name} — {error}"
+
+#: src/views/mainwindow.cpp
+msgid "Add to Playlist"
+msgstr "Toevoegen aan afspeellijst"
+
+#: src/views/mainwindow.cpp
+msgid "Open Video"
+msgstr "Video openen"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Videos and audio ({patterns})"
+msgstr "Video's en audio ({patterns})"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "All files (*)"
+msgstr "Alle bestanden (*)"
+
+#: src/views/mainwindow.cpp
+msgid "Add Subtitle File"
+msgstr "Ondertitelbestand toevoegen"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "Subtitles (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+msgstr "Ondertitels (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+
+#. TRANSLATORS: no subtitles shown.
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Off"
+msgstr "Uit"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Add Subtitle File…"
+msgstr "Ondertitelbestand toevoegen…"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitle Timing"
+msgstr "Ondertiteltiming"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Earlier"
+msgstr "Eerder tonen"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Later"
+msgstr "Later tonen"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Reset ({delay})"
+msgstr "Herstellen ({delay})"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "No Audio Tracks"
+msgstr "Geen audiotracks"
+
+#. TRANSLATORS: the normal playback speed.
+#: src/views/mainwindow.cpp
+msgid "Normal"
+msgstr "Normaal"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+#, python-brace-format
+msgid "Chapter {number}"
+msgstr "Hoofdstuk {number}"
+
+#: src/views/mainwindow.cpp
+msgid "About Video Player"
+msgstr "Over Videospeler"
+
+#: src/views/mainwindow.cpp
+msgid "Settings…"
+msgstr "Instellingen…"
+
+#: src/views/mainwindow.cpp
+msgid "Hide Video Player"
+msgstr "Videospeler verbergen"
+
+#: src/views/mainwindow.cpp
+msgid "Quit Video Player"
+msgstr "Videospeler afsluiten"
+
+#: src/views/mainwindow.cpp
+msgid "File"
+msgstr "Bestand"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open File…"
+msgstr "Bestand openen…"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open URL…"
+msgstr "URL openen…"
+
+#: src/views/mainwindow.cpp
+msgid "Open Recent"
+msgstr "Recent openen"
+
+#: src/views/mainwindow.cpp
+msgid "Clear Recent"
+msgstr "Recente items wissen"
+
+#: src/views/mainwindow.cpp
+msgid "Show in Files"
+msgstr "Tonen in Bestanden"
+
+#: src/views/mainwindow.cpp
+msgid "Take Screenshot"
+msgstr "Schermafbeelding maken"
+
+#: src/views/mainwindow.cpp
+msgid "Close Window"
+msgstr "Venster sluiten"
+
+#: src/views/mainwindow.cpp
+msgid "Previous"
+msgstr "Vorige"
+
+#: src/views/mainwindow.cpp
+msgid "Next"
+msgstr "Volgende"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Speed"
+msgstr "Snelheid"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Chapters"
+msgstr "Hoofdstukken"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Repeat"
+msgstr "Herhalen"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "Weergave"
+
+#: src/views/mainwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Schermvullende weergave"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "Minimaliseren"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "Zoomen"
+
+#: src/views/mainwindow.cpp
+msgid "Help"
+msgstr "Help"
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Playlist"
+msgstr "Verwijderen uit afspeellijst"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Resumed from {time}"
+msgstr "Hervat vanaf {time}"
+
+#: src/views/mainwindow.cpp
+msgid "End of playlist"
+msgstr "Einde van afspeellijst"
+
+#. TRANSLATORS: a jump such as "+10 s", then the time it lands on.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{seconds} s   {time}"
+msgstr "{sign}{seconds} s   {time}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Volume {percent}%"
+msgstr "Volume {percent}%"
+
+#: src/views/mainwindow.cpp
+msgid "Muted"
+msgstr "Geluid uit"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Speed {speed}"
+msgstr "Snelheid {speed}"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitles off"
+msgstr "Ondertitels uit"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitles: {track}"
+msgstr "Ondertitels: {track}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Audio: {track}"
+msgstr "Audio: {track}"
+
+#. TRANSLATORS: a subtitle delay such as "+100 ms".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{milliseconds} ms"
+msgstr "{sign}{milliseconds} ms"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitle delay {delay}"
+msgstr "Ondertitelvertraging {delay}"
+
+#: src/views/pages.cpp
+msgid "Drop a Video Here"
+msgstr "Zet hier een video neer"
+
+#: src/views/pages.cpp
+msgid "Or open a file or a web address to start watching."
+msgstr "Of open een bestand of webadres om te beginnen met kijken."
+
+#: src/views/pages.cpp
+msgid "Recent"
+msgstr "Recent"
+
+#: src/views/pages.cpp
+msgid "Clear"
+msgstr "Wissen"
+
+#: src/views/pages.cpp
+msgid "Unable to Play This File"
+msgstr "Kan dit bestand niet afspelen"
+
+#: src/views/pages.cpp
+msgid "Open Another File…"
+msgstr "Ander bestand openen…"
+
+#: src/views/pages.cpp
+msgid "Next File"
+msgstr "Volgend bestand"
+
+#: src/views/sidepanel.cpp
+msgid "Timing"
+msgstr "Timing"
+
+#: src/views/sidepanel.cpp
+msgid "Tracks"
+msgstr "Tracks"
+
+#: src/views/sidepanel.cpp
+msgid "Drop files here to add them."
+msgstr "Zet hier bestanden neer om ze toe te voegen."
+
+#: src/views/sidepanel.cpp
+msgid "Add Files…"
+msgstr "Bestanden toevoegen…"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat Off"
+msgstr "Herhalen uit"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat One"
+msgstr "Eén herhalen"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat All"
+msgstr "Alles herhalen"
+
+#: src/views/sidepanel.cpp
+msgid "Options"
+msgstr "Opties"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Left"
+msgstr "Linksom draaien"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Right"
+msgstr "Rechtsom draaien"
+
+#: cutefish-video-player.desktop
+msgid "Play videos and other media files"
+msgstr "Video's en andere mediabestanden afspelen"
+
+#: cutefish-video-player.desktop
+msgid "Video;Movie;Film;Player;Subtitles;"
+msgstr "Video;Film;Speler;Ondertitels;Movie;Player;Subtitles;"

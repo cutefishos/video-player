@@ -1,0 +1,663 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-video-player\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-13 16:33+0800\n"
+"PO-Revision-Date: 2026-11-29 12:00+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/player.cpp
+msgid "mpv could not be started"
+msgstr "Не вдалося запустити mpv"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing a video"
+msgstr "Відтворення відео"
+
+#: src/sleepinhibitor.cpp src/views/dialogs.cpp src/views/mainwindow.cpp
+#: cutefish-video-player.desktop
+msgid "Video Player"
+msgstr "Відеопрогравач"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing audio"
+msgstr "Відтворення аудіо"
+
+#. TRANSLATORS: a track's own title, then its language.
+#: src/tracks.cpp
+#, python-brace-format
+msgid "{title} ({language})"
+msgstr "{title} ({language})"
+
+#: src/tracks.cpp
+#, python-brace-format
+msgid "Track {number}"
+msgstr "Доріжка {number}"
+
+#: src/views/controlbar.cpp
+msgid "Unmute"
+msgstr "Увімкнути звук"
+
+#: src/views/controlbar.cpp src/views/dialogs.cpp
+msgid "Mute"
+msgstr "Вимкнути звук"
+
+#: src/views/controlbar.cpp
+msgid "Back 10 Seconds"
+msgstr "Назад на 10 секунд"
+
+#: src/views/controlbar.cpp
+msgid "Forward 10 Seconds"
+msgstr "Вперед на 10 секунд"
+
+#: src/views/controlbar.cpp
+msgid "Playlist, Tracks and Playback"
+msgstr "Список відтворення, доріжки й відтворення"
+
+#: src/views/controlbar.cpp
+msgid "Play Again"
+msgstr "Відтворити знову"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Play"
+msgstr "Відтворити"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Pause"
+msgstr "Пауза"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Вийти з повноекранного режиму"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Full Screen"
+msgstr "Повноекранний режим"
+
+#: src/views/dialogs.cpp
+msgid "Open URL"
+msgstr "Відкрити URL"
+
+#: src/views/dialogs.cpp
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: src/views/dialogs.cpp
+msgid "Open"
+msgstr "Відкрити"
+
+#: src/views/dialogs.cpp
+msgid "Plays videos with subtitles and playlists."
+msgstr "Відтворює відео із субтитрами та списками відтворення."
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Media Info"
+msgstr "Відомості про медіафайл"
+
+#. TRANSLATORS: a bit rate in kilobits per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} kb/s"
+msgstr "{rate} кбіт/с"
+
+#: src/views/dialogs.cpp
+msgid "Location"
+msgstr "Розташування"
+
+#: src/views/dialogs.cpp
+msgid "Format"
+msgstr "Формат"
+
+#: src/views/dialogs.cpp
+msgid "Size"
+msgstr "Розмір"
+
+#: src/views/dialogs.cpp
+msgid "Duration"
+msgstr "Тривалість"
+
+#: src/views/dialogs.cpp
+msgid "Video"
+msgstr "Відео"
+
+#: src/views/dialogs.cpp
+msgid "Codec"
+msgstr "Кодек"
+
+#: src/views/dialogs.cpp
+msgid "Resolution"
+msgstr "Роздільність"
+
+#. TRANSLATORS: a picture's width and height in pixels.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{width} × {height}"
+msgstr "{width} × {height}"
+
+#: src/views/dialogs.cpp
+msgid "Frame rate"
+msgstr "Частота кадрів"
+
+#. TRANSLATORS: a frame rate in frames per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} fps"
+msgstr "{rate} кадр/с"
+
+#: src/views/dialogs.cpp
+msgid "Bit rate"
+msgstr "Бітрейт"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Audio"
+msgstr "Аудіо"
+
+#: src/views/dialogs.cpp
+msgid "Channels"
+msgstr "Канали"
+
+#: src/views/dialogs.cpp
+msgid "Sample rate"
+msgstr "Частота дискретизації"
+
+#. TRANSLATORS: a sample rate in hertz.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} Hz"
+msgstr "{rate} Гц"
+
+#: src/views/dialogs.cpp
+msgid "Settings"
+msgstr "Налаштування"
+
+#. TRANSLATORS: follow the language the desktop is shown in.
+#: src/views/dialogs.cpp
+msgid "Display Language"
+msgstr "Мова інтерфейсу"
+
+#: src/views/dialogs.cpp
+msgid "Small"
+msgstr "Малий"
+
+#: src/views/dialogs.cpp
+msgid "Medium"
+msgstr "Середній"
+
+#: src/views/dialogs.cpp
+msgid "Large"
+msgstr "Великий"
+
+#: src/views/dialogs.cpp
+msgid "Extra Large"
+msgstr "Дуже великий"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playback"
+msgstr "Відтворення"
+
+#: src/views/dialogs.cpp
+msgid "Resume where you left off"
+msgstr "Продовжувати з місця зупинки"
+
+#: src/views/dialogs.cpp
+msgid "Play the other videos in the folder"
+msgstr "Відтворювати інші відео в теці"
+
+#: src/views/dialogs.cpp
+msgid "Audio language"
+msgstr "Мова аудіо"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Subtitles"
+msgstr "Субтитри"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle language"
+msgstr "Мова субтитрів"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle size"
+msgstr "Розмір субтитрів"
+
+#: src/views/dialogs.cpp
+msgid "Screenshots"
+msgstr "Знімки екрана"
+
+#: src/views/dialogs.cpp
+msgid "Save to"
+msgstr "Зберігати в"
+
+#: src/views/dialogs.cpp
+msgid "Change…"
+msgstr "Змінити…"
+
+#: src/views/dialogs.cpp
+msgid "Save Screenshots To"
+msgstr "Зберігати знімки екрана в"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Keyboard Shortcuts"
+msgstr "Комбінації клавіш"
+
+#: src/views/dialogs.cpp
+msgid "Play or pause"
+msgstr "Відтворити або призупинити"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 5 seconds"
+msgstr "Назад або вперед на 5 секунд"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 30 seconds"
+msgstr "Назад або вперед на 30 секунд"
+
+#: src/views/dialogs.cpp
+msgid "Go to the start or the end"
+msgstr "Перейти на початок або в кінець"
+
+#: src/views/dialogs.cpp
+msgid "Slower, faster, normal speed"
+msgstr "Повільніше, швидше, звичайна швидкість"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next frame"
+msgstr "Попередній або наступний кадр"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next chapter"
+msgstr "Попередній або наступний розділ"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next file"
+msgstr "Попередній або наступний файл"
+
+#: src/views/dialogs.cpp
+msgid "Sound and Subtitles"
+msgstr "Звук і субтитри"
+
+#: src/views/dialogs.cpp
+msgid "Volume up or down"
+msgstr "Гучність вище або нижче"
+
+#: src/views/dialogs.cpp
+msgid "Next audio track"
+msgstr "Наступна аудіодоріжка"
+
+#: src/views/dialogs.cpp
+msgid "Next or previous subtitle"
+msgstr "Наступні або попередні субтитри"
+
+#: src/views/dialogs.cpp
+msgid "Show or hide subtitles"
+msgstr "Показати або сховати субтитри"
+
+#: src/views/dialogs.cpp
+msgid "Subtitles earlier or later"
+msgstr "Субтитри раніше або пізніше"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Window"
+msgstr "Вікно"
+
+#: src/views/dialogs.cpp
+msgid "Full screen"
+msgstr "Повноекранний режим"
+
+#. TRANSLATORS: key names stay as they are.
+#: src/views/dialogs.cpp
+msgid "F, F11, double-click"
+msgstr "F, F11, подвійне клацання"
+
+#: src/views/dialogs.cpp
+msgid "Leave full screen"
+msgstr "Вийти з повноекранного режиму"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playlist"
+msgstr "Список відтворення"
+
+#: src/views/dialogs.cpp
+msgid "Open a file"
+msgstr "Відкрити файл"
+
+#: src/views/dialogs.cpp
+msgid "Open a URL"
+msgstr "Відкрити URL"
+
+#: src/views/dialogs.cpp
+msgid "Take a screenshot"
+msgstr "Зробити знімок екрана"
+
+#: src/views/dialogs.cpp
+msgid "Media info"
+msgstr "Відомості про медіафайл"
+
+#: src/views/dialogs.cpp
+msgid "Keyboard shortcuts"
+msgstr "Комбінації клавіш"
+
+#: src/views/dialogs.cpp
+msgid "Close"
+msgstr "Закрити"
+
+#: src/views/mainwindow.cpp
+msgid "Drop to Play"
+msgstr "Перетягніть, щоб відтворити"
+
+#: src/views/mainwindow.cpp
+msgid "Screenshot saved"
+msgstr "Знімок екрана збережено"
+
+#: src/views/mainwindow.cpp
+msgid "Show"
+msgstr "Показати"
+
+#: src/views/mainwindow.cpp
+msgid "Could not save the screenshot"
+msgstr "Не вдалося зберегти знімок екрана"
+
+#: src/views/mainwindow.cpp
+msgid "Could not open the subtitle file"
+msgstr "Не вдалося відкрити файл субтитрів"
+
+#. TRANSLATORS: a file's name, then why it could not be played.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{name} — {error}"
+msgstr "{name} — {error}"
+
+#: src/views/mainwindow.cpp
+msgid "Add to Playlist"
+msgstr "Додати до списку відтворення"
+
+#: src/views/mainwindow.cpp
+msgid "Open Video"
+msgstr "Відкрити відео"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Videos and audio ({patterns})"
+msgstr "Відео та аудіо ({patterns})"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "All files (*)"
+msgstr "Усі файли (*)"
+
+#: src/views/mainwindow.cpp
+msgid "Add Subtitle File"
+msgstr "Додати файл субтитрів"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "Subtitles (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+msgstr "Субтитри (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+
+#. TRANSLATORS: no subtitles shown.
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Off"
+msgstr "Вимкнено"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Add Subtitle File…"
+msgstr "Додати файл субтитрів…"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitle Timing"
+msgstr "Синхронізація субтитрів"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Earlier"
+msgstr "Показувати раніше"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Later"
+msgstr "Показувати пізніше"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Reset ({delay})"
+msgstr "Скинути ({delay})"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "No Audio Tracks"
+msgstr "Немає аудіодоріжок"
+
+#. TRANSLATORS: the normal playback speed.
+#: src/views/mainwindow.cpp
+msgid "Normal"
+msgstr "Звичайна"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+#, python-brace-format
+msgid "Chapter {number}"
+msgstr "Розділ {number}"
+
+#: src/views/mainwindow.cpp
+msgid "About Video Player"
+msgstr "Про застосунок «Відеопрогравач»"
+
+#: src/views/mainwindow.cpp
+msgid "Settings…"
+msgstr "Налаштування…"
+
+#: src/views/mainwindow.cpp
+msgid "Hide Video Player"
+msgstr "Сховати «Відеопрогравач»"
+
+#: src/views/mainwindow.cpp
+msgid "Quit Video Player"
+msgstr "Вийти з «Відеопрогравача»"
+
+#: src/views/mainwindow.cpp
+msgid "File"
+msgstr "Файл"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open File…"
+msgstr "Відкрити файл…"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open URL…"
+msgstr "Відкрити URL…"
+
+#: src/views/mainwindow.cpp
+msgid "Open Recent"
+msgstr "Відкрити недавні"
+
+#: src/views/mainwindow.cpp
+msgid "Clear Recent"
+msgstr "Очистити недавні"
+
+#: src/views/mainwindow.cpp
+msgid "Show in Files"
+msgstr "Показати у Файлах"
+
+#: src/views/mainwindow.cpp
+msgid "Take Screenshot"
+msgstr "Зробити знімок екрана"
+
+#: src/views/mainwindow.cpp
+msgid "Close Window"
+msgstr "Закрити вікно"
+
+#: src/views/mainwindow.cpp
+msgid "Previous"
+msgstr "Попередній"
+
+#: src/views/mainwindow.cpp
+msgid "Next"
+msgstr "Наступний"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Speed"
+msgstr "Швидкість"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Chapters"
+msgstr "Розділи"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Repeat"
+msgstr "Повтор"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "Вигляд"
+
+#: src/views/mainwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Увімкнути повноекранний режим"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "Згорнути"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "Масштабувати"
+
+#: src/views/mainwindow.cpp
+msgid "Help"
+msgstr "Довідка"
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Playlist"
+msgstr "Вилучити зі списку відтворення"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Resumed from {time}"
+msgstr "Продовжено з {time}"
+
+#: src/views/mainwindow.cpp
+msgid "End of playlist"
+msgstr "Кінець списку відтворення"
+
+#. TRANSLATORS: a jump such as "+10 s", then the time it lands on.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{seconds} s   {time}"
+msgstr "{sign}{seconds} с   {time}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Volume {percent}%"
+msgstr "Гучність {percent}%"
+
+#: src/views/mainwindow.cpp
+msgid "Muted"
+msgstr "Звук вимкнено"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Speed {speed}"
+msgstr "Швидкість {speed}"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitles off"
+msgstr "Субтитри вимкнено"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitles: {track}"
+msgstr "Субтитри: {track}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Audio: {track}"
+msgstr "Аудіо: {track}"
+
+#. TRANSLATORS: a subtitle delay such as "+100 ms".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{milliseconds} ms"
+msgstr "{sign}{milliseconds} мс"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitle delay {delay}"
+msgstr "Затримка субтитрів {delay}"
+
+#: src/views/pages.cpp
+msgid "Drop a Video Here"
+msgstr "Перетягніть сюди відео"
+
+#: src/views/pages.cpp
+msgid "Or open a file or a web address to start watching."
+msgstr "Або відкрийте файл чи вебадресу, щоб почати перегляд."
+
+#: src/views/pages.cpp
+msgid "Recent"
+msgstr "Недавні"
+
+#: src/views/pages.cpp
+msgid "Clear"
+msgstr "Очистити"
+
+#: src/views/pages.cpp
+msgid "Unable to Play This File"
+msgstr "Не вдається відтворити цей файл"
+
+#: src/views/pages.cpp
+msgid "Open Another File…"
+msgstr "Відкрити інший файл…"
+
+#: src/views/pages.cpp
+msgid "Next File"
+msgstr "Наступний файл"
+
+#: src/views/sidepanel.cpp
+msgid "Timing"
+msgstr "Синхронізація"
+
+#: src/views/sidepanel.cpp
+msgid "Tracks"
+msgstr "Доріжки"
+
+#: src/views/sidepanel.cpp
+msgid "Drop files here to add them."
+msgstr "Перетягніть сюди файли, щоб додати їх."
+
+#: src/views/sidepanel.cpp
+msgid "Add Files…"
+msgstr "Додати файли…"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat Off"
+msgstr "Повтор вимкнено"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat One"
+msgstr "Повторювати один"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat All"
+msgstr "Повторювати всі"
+
+#: src/views/sidepanel.cpp
+msgid "Options"
+msgstr "Параметри"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Left"
+msgstr "Повернути ліворуч"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Right"
+msgstr "Повернути праворуч"
+
+#: cutefish-video-player.desktop
+msgid "Play videos and other media files"
+msgstr "Відтворення відео та інших медіафайлів"
+
+#: cutefish-video-player.desktop
+msgid "Video;Movie;Film;Player;Subtitles;"
+msgstr "Відео;Фільм;Кіно;Програвач;Субтитри;Video;Player;"
