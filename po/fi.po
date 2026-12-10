@@ -1,0 +1,663 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-video-player\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-13 16:33+0800\n"
+"PO-Revision-Date: 2026-11-13 16:33+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/player.cpp
+msgid "mpv could not be started"
+msgstr "mpv:tä ei voitu käynnistää"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing a video"
+msgstr "Toistetaan videota"
+
+#: src/sleepinhibitor.cpp src/views/dialogs.cpp src/views/mainwindow.cpp
+#: cutefish-video-player.desktop
+msgid "Video Player"
+msgstr "Videosoitin"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing audio"
+msgstr "Toistetaan ääntä"
+
+#. TRANSLATORS: a track's own title, then its language.
+#: src/tracks.cpp
+#, python-brace-format
+msgid "{title} ({language})"
+msgstr "{title} ({language})"
+
+#: src/tracks.cpp
+#, python-brace-format
+msgid "Track {number}"
+msgstr "Raita {number}"
+
+#: src/views/controlbar.cpp
+msgid "Unmute"
+msgstr "Poista mykistys"
+
+#: src/views/controlbar.cpp src/views/dialogs.cpp
+msgid "Mute"
+msgstr "Mykistä"
+
+#: src/views/controlbar.cpp
+msgid "Back 10 Seconds"
+msgstr "Taaksepäin 10 sekuntia"
+
+#: src/views/controlbar.cpp
+msgid "Forward 10 Seconds"
+msgstr "Eteenpäin 10 sekuntia"
+
+#: src/views/controlbar.cpp
+msgid "Playlist, Tracks and Playback"
+msgstr "Soittolista, raidat ja toisto"
+
+#: src/views/controlbar.cpp
+msgid "Play Again"
+msgstr "Toista uudelleen"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Play"
+msgstr "Toista"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Pause"
+msgstr "Keskeytä"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Poistu koko näytöstä"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Full Screen"
+msgstr "Koko näyttö"
+
+#: src/views/dialogs.cpp
+msgid "Open URL"
+msgstr "Avaa verkko-osoite"
+
+#: src/views/dialogs.cpp
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: src/views/dialogs.cpp
+msgid "Open"
+msgstr "Avaa"
+
+#: src/views/dialogs.cpp
+msgid "Plays videos with subtitles and playlists."
+msgstr "Toistaa videoita tekstityksillä ja soittolistoilla."
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Media Info"
+msgstr "Mediatiedot"
+
+#. TRANSLATORS: a bit rate in kilobits per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} kb/s"
+msgstr "{rate} kb/s"
+
+#: src/views/dialogs.cpp
+msgid "Location"
+msgstr "Sijainti"
+
+#: src/views/dialogs.cpp
+msgid "Format"
+msgstr "Muoto"
+
+#: src/views/dialogs.cpp
+msgid "Size"
+msgstr "Koko"
+
+#: src/views/dialogs.cpp
+msgid "Duration"
+msgstr "Kesto"
+
+#: src/views/dialogs.cpp
+msgid "Video"
+msgstr "Video"
+
+#: src/views/dialogs.cpp
+msgid "Codec"
+msgstr "Koodekki"
+
+#: src/views/dialogs.cpp
+msgid "Resolution"
+msgstr "Tarkkuus"
+
+#. TRANSLATORS: a picture's width and height in pixels.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{width} × {height}"
+msgstr "{width} × {height}"
+
+#: src/views/dialogs.cpp
+msgid "Frame rate"
+msgstr "Kuvataajuus"
+
+#. TRANSLATORS: a frame rate in frames per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} fps"
+msgstr "{rate} kuvaa/s"
+
+#: src/views/dialogs.cpp
+msgid "Bit rate"
+msgstr "Bittinopeus"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Audio"
+msgstr "Ääni"
+
+#: src/views/dialogs.cpp
+msgid "Channels"
+msgstr "Kanavat"
+
+#: src/views/dialogs.cpp
+msgid "Sample rate"
+msgstr "Näytteenottotaajuus"
+
+#. TRANSLATORS: a sample rate in hertz.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: src/views/dialogs.cpp
+msgid "Settings"
+msgstr "Asetukset"
+
+#. TRANSLATORS: follow the language the desktop is shown in.
+#: src/views/dialogs.cpp
+msgid "Display Language"
+msgstr "Näyttökieli"
+
+#: src/views/dialogs.cpp
+msgid "Small"
+msgstr "Pieni"
+
+#: src/views/dialogs.cpp
+msgid "Medium"
+msgstr "Keskikokoinen"
+
+#: src/views/dialogs.cpp
+msgid "Large"
+msgstr "Suuri"
+
+#: src/views/dialogs.cpp
+msgid "Extra Large"
+msgstr "Erittäin suuri"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playback"
+msgstr "Toisto"
+
+#: src/views/dialogs.cpp
+msgid "Resume where you left off"
+msgstr "Jatka siitä, mihin jäit"
+
+#: src/views/dialogs.cpp
+msgid "Play the other videos in the folder"
+msgstr "Toista kansion muut videot"
+
+#: src/views/dialogs.cpp
+msgid "Audio language"
+msgstr "Äänen kieli"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Subtitles"
+msgstr "Tekstitykset"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle language"
+msgstr "Tekstityksen kieli"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle size"
+msgstr "Tekstityksen koko"
+
+#: src/views/dialogs.cpp
+msgid "Screenshots"
+msgstr "Kuvakaappaukset"
+
+#: src/views/dialogs.cpp
+msgid "Save to"
+msgstr "Tallenna kohteeseen"
+
+#: src/views/dialogs.cpp
+msgid "Change…"
+msgstr "Vaihda…"
+
+#: src/views/dialogs.cpp
+msgid "Save Screenshots To"
+msgstr "Tallenna kuvakaappaukset kohteeseen"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Keyboard Shortcuts"
+msgstr "Pikanäppäimet"
+
+#: src/views/dialogs.cpp
+msgid "Play or pause"
+msgstr "Toista tai keskeytä"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 5 seconds"
+msgstr "Siirry 5 sekuntia taakse- tai eteenpäin"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 30 seconds"
+msgstr "Siirry 30 sekuntia taakse- tai eteenpäin"
+
+#: src/views/dialogs.cpp
+msgid "Go to the start or the end"
+msgstr "Siirry alkuun tai loppuun"
+
+#: src/views/dialogs.cpp
+msgid "Slower, faster, normal speed"
+msgstr "Hidasta, nopeuta, normaali nopeus"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next frame"
+msgstr "Edellinen tai seuraava ruutu"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next chapter"
+msgstr "Edellinen tai seuraava luku"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next file"
+msgstr "Edellinen tai seuraava tiedosto"
+
+#: src/views/dialogs.cpp
+msgid "Sound and Subtitles"
+msgstr "Ääni ja tekstitykset"
+
+#: src/views/dialogs.cpp
+msgid "Volume up or down"
+msgstr "Lisää tai vähennä äänenvoimakkuutta"
+
+#: src/views/dialogs.cpp
+msgid "Next audio track"
+msgstr "Seuraava ääniraita"
+
+#: src/views/dialogs.cpp
+msgid "Next or previous subtitle"
+msgstr "Seuraava tai edellinen tekstitys"
+
+#: src/views/dialogs.cpp
+msgid "Show or hide subtitles"
+msgstr "Näytä tai piilota tekstitys"
+
+#: src/views/dialogs.cpp
+msgid "Subtitles earlier or later"
+msgstr "Siirrä tekstitystä aiemmaksi tai myöhemmäksi"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Window"
+msgstr "Ikkuna"
+
+#: src/views/dialogs.cpp
+msgid "Full screen"
+msgstr "Koko näyttö"
+
+#. TRANSLATORS: key names stay as they are.
+#: src/views/dialogs.cpp
+msgid "F, F11, double-click"
+msgstr "F, F11, kaksoisnapsautus"
+
+#: src/views/dialogs.cpp
+msgid "Leave full screen"
+msgstr "Poistu koko näytöstä"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playlist"
+msgstr "Soittolista"
+
+#: src/views/dialogs.cpp
+msgid "Open a file"
+msgstr "Avaa tiedosto"
+
+#: src/views/dialogs.cpp
+msgid "Open a URL"
+msgstr "Avaa verkko-osoite"
+
+#: src/views/dialogs.cpp
+msgid "Take a screenshot"
+msgstr "Ota kuvakaappaus"
+
+#: src/views/dialogs.cpp
+msgid "Media info"
+msgstr "Mediatiedot"
+
+#: src/views/dialogs.cpp
+msgid "Keyboard shortcuts"
+msgstr "Pikanäppäimet"
+
+#: src/views/dialogs.cpp
+msgid "Close"
+msgstr "Sulje"
+
+#: src/views/mainwindow.cpp
+msgid "Drop to Play"
+msgstr "Pudota toistettavaksi"
+
+#: src/views/mainwindow.cpp
+msgid "Screenshot saved"
+msgstr "Kuvakaappaus tallennettu"
+
+#: src/views/mainwindow.cpp
+msgid "Show"
+msgstr "Näytä"
+
+#: src/views/mainwindow.cpp
+msgid "Could not save the screenshot"
+msgstr "Kuvakaappausta ei voitu tallentaa"
+
+#: src/views/mainwindow.cpp
+msgid "Could not open the subtitle file"
+msgstr "Tekstitystiedostoa ei voitu avata"
+
+#. TRANSLATORS: a file's name, then why it could not be played.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{name} — {error}"
+msgstr "{name} — {error}"
+
+#: src/views/mainwindow.cpp
+msgid "Add to Playlist"
+msgstr "Lisää soittolistaan"
+
+#: src/views/mainwindow.cpp
+msgid "Open Video"
+msgstr "Avaa video"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Videos and audio ({patterns})"
+msgstr "Videot ja äänitiedostot ({patterns})"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "All files (*)"
+msgstr "Kaikki tiedostot (*)"
+
+#: src/views/mainwindow.cpp
+msgid "Add Subtitle File"
+msgstr "Lisää tekstitystiedosto"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "Subtitles (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+msgstr "Tekstitykset (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+
+#. TRANSLATORS: no subtitles shown.
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Off"
+msgstr "Pois"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Add Subtitle File…"
+msgstr "Lisää tekstitystiedosto…"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitle Timing"
+msgstr "Tekstityksen ajoitus"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Earlier"
+msgstr "Näytä aiemmin"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Later"
+msgstr "Näytä myöhemmin"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Reset ({delay})"
+msgstr "Palauta ({delay})"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "No Audio Tracks"
+msgstr "Ei ääniraitoja"
+
+#. TRANSLATORS: the normal playback speed.
+#: src/views/mainwindow.cpp
+msgid "Normal"
+msgstr "Normaali"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+#, python-brace-format
+msgid "Chapter {number}"
+msgstr "Luku {number}"
+
+#: src/views/mainwindow.cpp
+msgid "About Video Player"
+msgstr "Tietoja Videosoitin-sovelluksesta"
+
+#: src/views/mainwindow.cpp
+msgid "Settings…"
+msgstr "Asetukset…"
+
+#: src/views/mainwindow.cpp
+msgid "Hide Video Player"
+msgstr "Kätke Videosoitin"
+
+#: src/views/mainwindow.cpp
+msgid "Quit Video Player"
+msgstr "Lopeta Videosoitin"
+
+#: src/views/mainwindow.cpp
+msgid "File"
+msgstr "Tiedosto"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open File…"
+msgstr "Avaa tiedosto…"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open URL…"
+msgstr "Avaa verkko-osoite…"
+
+#: src/views/mainwindow.cpp
+msgid "Open Recent"
+msgstr "Avaa viimeaikainen"
+
+#: src/views/mainwindow.cpp
+msgid "Clear Recent"
+msgstr "Tyhjennä viimeaikaiset"
+
+#: src/views/mainwindow.cpp
+msgid "Show in Files"
+msgstr "Näytä Tiedostot-sovelluksessa"
+
+#: src/views/mainwindow.cpp
+msgid "Take Screenshot"
+msgstr "Ota kuvakaappaus"
+
+#: src/views/mainwindow.cpp
+msgid "Close Window"
+msgstr "Sulje ikkuna"
+
+#: src/views/mainwindow.cpp
+msgid "Previous"
+msgstr "Edellinen"
+
+#: src/views/mainwindow.cpp
+msgid "Next"
+msgstr "Seuraava"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Speed"
+msgstr "Nopeus"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Chapters"
+msgstr "Luvut"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Repeat"
+msgstr "Toista"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "Näytä"
+
+#: src/views/mainwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Siirry koko näyttöön"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "Pienennä"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "Zoomaa"
+
+#: src/views/mainwindow.cpp
+msgid "Help"
+msgstr "Ohje"
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Playlist"
+msgstr "Poista soittolistasta"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Resumed from {time}"
+msgstr "Jatkettiin kohdasta {time}"
+
+#: src/views/mainwindow.cpp
+msgid "End of playlist"
+msgstr "Soittolistan loppu"
+
+#. TRANSLATORS: a jump such as "+10 s", then the time it lands on.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{seconds} s   {time}"
+msgstr "{sign}{seconds} s   {time}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Volume {percent}%"
+msgstr "Äänenvoimakkuus {percent} %"
+
+#: src/views/mainwindow.cpp
+msgid "Muted"
+msgstr "Mykistetty"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Speed {speed}"
+msgstr "Nopeus {speed}"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitles off"
+msgstr "Tekstitys pois"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitles: {track}"
+msgstr "Tekstitys: {track}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Audio: {track}"
+msgstr "Ääni: {track}"
+
+#. TRANSLATORS: a subtitle delay such as "+100 ms".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{milliseconds} ms"
+msgstr "{sign}{milliseconds} ms"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitle delay {delay}"
+msgstr "Tekstityksen viive {delay}"
+
+#: src/views/pages.cpp
+msgid "Drop a Video Here"
+msgstr "Pudota video tähän"
+
+#: src/views/pages.cpp
+msgid "Or open a file or a web address to start watching."
+msgstr "Tai aloita katselu avaamalla tiedosto tai verkko-osoite."
+
+#: src/views/pages.cpp
+msgid "Recent"
+msgstr "Viimeisimmät"
+
+#: src/views/pages.cpp
+msgid "Clear"
+msgstr "Tyhjennä"
+
+#: src/views/pages.cpp
+msgid "Unable to Play This File"
+msgstr "Tätä tiedostoa ei voi toistaa"
+
+#: src/views/pages.cpp
+msgid "Open Another File…"
+msgstr "Avaa toinen tiedosto…"
+
+#: src/views/pages.cpp
+msgid "Next File"
+msgstr "Seuraava tiedosto"
+
+#: src/views/sidepanel.cpp
+msgid "Timing"
+msgstr "Ajoitus"
+
+#: src/views/sidepanel.cpp
+msgid "Tracks"
+msgstr "Raidat"
+
+#: src/views/sidepanel.cpp
+msgid "Drop files here to add them."
+msgstr "Lisää tiedostoja pudottamalla ne tähän."
+
+#: src/views/sidepanel.cpp
+msgid "Add Files…"
+msgstr "Lisää tiedostoja…"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat Off"
+msgstr "Ei toistoa"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat One"
+msgstr "Toista yksi"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat All"
+msgstr "Toista kaikki"
+
+#: src/views/sidepanel.cpp
+msgid "Options"
+msgstr "Valinnat"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Left"
+msgstr "Kierrä vasemmalle"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Right"
+msgstr "Kierrä oikealle"
+
+#: cutefish-video-player.desktop
+msgid "Play videos and other media files"
+msgstr "Toista videoita ja muita mediatiedostoja"
+
+#: cutefish-video-player.desktop
+msgid "Video;Movie;Film;Player;Subtitles;"
+msgstr "Video;Elokuva;Soitin;Tekstitys;"
