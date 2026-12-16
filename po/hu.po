@@ -1,0 +1,663 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-video-player\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-13 16:33+0800\n"
+"PO-Revision-Date: 2026-11-13 16:33+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/player.cpp
+msgid "mpv could not be started"
+msgstr "Az mpv nem indítható el"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing a video"
+msgstr "Videó lejátszása"
+
+#: src/sleepinhibitor.cpp src/views/dialogs.cpp src/views/mainwindow.cpp
+#: cutefish-video-player.desktop
+msgid "Video Player"
+msgstr "Videólejátszó"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing audio"
+msgstr "Hang lejátszása"
+
+#. TRANSLATORS: a track's own title, then its language.
+#: src/tracks.cpp
+#, python-brace-format
+msgid "{title} ({language})"
+msgstr "{title} ({language})"
+
+#: src/tracks.cpp
+#, python-brace-format
+msgid "Track {number}"
+msgstr "{number}. sáv"
+
+#: src/views/controlbar.cpp
+msgid "Unmute"
+msgstr "Némítás feloldása"
+
+#: src/views/controlbar.cpp src/views/dialogs.cpp
+msgid "Mute"
+msgstr "Némítás"
+
+#: src/views/controlbar.cpp
+msgid "Back 10 Seconds"
+msgstr "Vissza 10 másodperccel"
+
+#: src/views/controlbar.cpp
+msgid "Forward 10 Seconds"
+msgstr "Előre 10 másodperccel"
+
+#: src/views/controlbar.cpp
+msgid "Playlist, Tracks and Playback"
+msgstr "Lejátszási lista, sávok és lejátszás"
+
+#: src/views/controlbar.cpp
+msgid "Play Again"
+msgstr "Lejátszás újra"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Play"
+msgstr "Lejátszás"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Pause"
+msgstr "Szünet"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Kilépés a teljes képernyőből"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Full Screen"
+msgstr "Teljes képernyő"
+
+#: src/views/dialogs.cpp
+msgid "Open URL"
+msgstr "URL megnyitása"
+
+#: src/views/dialogs.cpp
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/views/dialogs.cpp
+msgid "Open"
+msgstr "Megnyitás"
+
+#: src/views/dialogs.cpp
+msgid "Plays videos with subtitles and playlists."
+msgstr "Videók lejátszása feliratokkal és lejátszási listákkal."
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Media Info"
+msgstr "Médiainformációk"
+
+#. TRANSLATORS: a bit rate in kilobits per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} kb/s"
+msgstr "{rate} kb/s"
+
+#: src/views/dialogs.cpp
+msgid "Location"
+msgstr "Hely"
+
+#: src/views/dialogs.cpp
+msgid "Format"
+msgstr "Formátum"
+
+#: src/views/dialogs.cpp
+msgid "Size"
+msgstr "Méret"
+
+#: src/views/dialogs.cpp
+msgid "Duration"
+msgstr "Időtartam"
+
+#: src/views/dialogs.cpp
+msgid "Video"
+msgstr "Videó"
+
+#: src/views/dialogs.cpp
+msgid "Codec"
+msgstr "Kodek"
+
+#: src/views/dialogs.cpp
+msgid "Resolution"
+msgstr "Felbontás"
+
+#. TRANSLATORS: a picture's width and height in pixels.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{width} × {height}"
+msgstr "{width} × {height}"
+
+#: src/views/dialogs.cpp
+msgid "Frame rate"
+msgstr "Képkockasebesség"
+
+#. TRANSLATORS: a frame rate in frames per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} fps"
+msgstr "{rate} fps"
+
+#: src/views/dialogs.cpp
+msgid "Bit rate"
+msgstr "Bitráta"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Audio"
+msgstr "Hang"
+
+#: src/views/dialogs.cpp
+msgid "Channels"
+msgstr "Csatornák"
+
+#: src/views/dialogs.cpp
+msgid "Sample rate"
+msgstr "Mintavételi frekvencia"
+
+#. TRANSLATORS: a sample rate in hertz.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: src/views/dialogs.cpp
+msgid "Settings"
+msgstr "Beállítások"
+
+#. TRANSLATORS: follow the language the desktop is shown in.
+#: src/views/dialogs.cpp
+msgid "Display Language"
+msgstr "A megjelenítés nyelve"
+
+#: src/views/dialogs.cpp
+msgid "Small"
+msgstr "Kicsi"
+
+#: src/views/dialogs.cpp
+msgid "Medium"
+msgstr "Közepes"
+
+#: src/views/dialogs.cpp
+msgid "Large"
+msgstr "Nagy"
+
+#: src/views/dialogs.cpp
+msgid "Extra Large"
+msgstr "Extra nagy"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playback"
+msgstr "Lejátszás"
+
+#: src/views/dialogs.cpp
+msgid "Resume where you left off"
+msgstr "Folytatás onnan, ahol abbahagyta"
+
+#: src/views/dialogs.cpp
+msgid "Play the other videos in the folder"
+msgstr "A mappában lévő többi videó lejátszása"
+
+#: src/views/dialogs.cpp
+msgid "Audio language"
+msgstr "Hang nyelve"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Subtitles"
+msgstr "Feliratok"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle language"
+msgstr "Felirat nyelve"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle size"
+msgstr "Felirat mérete"
+
+#: src/views/dialogs.cpp
+msgid "Screenshots"
+msgstr "Képernyőképek"
+
+#: src/views/dialogs.cpp
+msgid "Save to"
+msgstr "Mentés ide"
+
+#: src/views/dialogs.cpp
+msgid "Change…"
+msgstr "Módosítás…"
+
+#: src/views/dialogs.cpp
+msgid "Save Screenshots To"
+msgstr "Képernyőképek mentési helye"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Keyboard Shortcuts"
+msgstr "Billentyűparancsok"
+
+#: src/views/dialogs.cpp
+msgid "Play or pause"
+msgstr "Lejátszás vagy szüneteltetés"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 5 seconds"
+msgstr "Vissza vagy előre 5 másodperccel"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 30 seconds"
+msgstr "Vissza vagy előre 30 másodperccel"
+
+#: src/views/dialogs.cpp
+msgid "Go to the start or the end"
+msgstr "Ugrás az elejére vagy a végére"
+
+#: src/views/dialogs.cpp
+msgid "Slower, faster, normal speed"
+msgstr "Lassabb, gyorsabb, normál sebesség"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next frame"
+msgstr "Előző vagy következő képkocka"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next chapter"
+msgstr "Előző vagy következő fejezet"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next file"
+msgstr "Előző vagy következő fájl"
+
+#: src/views/dialogs.cpp
+msgid "Sound and Subtitles"
+msgstr "Hang és feliratok"
+
+#: src/views/dialogs.cpp
+msgid "Volume up or down"
+msgstr "Hangerő növelése vagy csökkentése"
+
+#: src/views/dialogs.cpp
+msgid "Next audio track"
+msgstr "Következő hangsáv"
+
+#: src/views/dialogs.cpp
+msgid "Next or previous subtitle"
+msgstr "Következő vagy előző felirat"
+
+#: src/views/dialogs.cpp
+msgid "Show or hide subtitles"
+msgstr "Feliratok megjelenítése vagy elrejtése"
+
+#: src/views/dialogs.cpp
+msgid "Subtitles earlier or later"
+msgstr "Feliratok előrébb vagy hátrébb hozása"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Window"
+msgstr "Ablak"
+
+#: src/views/dialogs.cpp
+msgid "Full screen"
+msgstr "Teljes képernyő"
+
+#. TRANSLATORS: key names stay as they are.
+#: src/views/dialogs.cpp
+msgid "F, F11, double-click"
+msgstr "F, F11, dupla kattintás"
+
+#: src/views/dialogs.cpp
+msgid "Leave full screen"
+msgstr "Kilépés a teljes képernyőből"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playlist"
+msgstr "Lejátszási lista"
+
+#: src/views/dialogs.cpp
+msgid "Open a file"
+msgstr "Fájl megnyitása"
+
+#: src/views/dialogs.cpp
+msgid "Open a URL"
+msgstr "URL megnyitása"
+
+#: src/views/dialogs.cpp
+msgid "Take a screenshot"
+msgstr "Képernyőkép készítése"
+
+#: src/views/dialogs.cpp
+msgid "Media info"
+msgstr "Médiainformációk"
+
+#: src/views/dialogs.cpp
+msgid "Keyboard shortcuts"
+msgstr "Billentyűparancsok"
+
+#: src/views/dialogs.cpp
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/views/mainwindow.cpp
+msgid "Drop to Play"
+msgstr "Húzza ide a lejátszáshoz"
+
+#: src/views/mainwindow.cpp
+msgid "Screenshot saved"
+msgstr "Képernyőkép mentve"
+
+#: src/views/mainwindow.cpp
+msgid "Show"
+msgstr "Megjelenítés"
+
+#: src/views/mainwindow.cpp
+msgid "Could not save the screenshot"
+msgstr "Nem sikerült menteni a képernyőképet"
+
+#: src/views/mainwindow.cpp
+msgid "Could not open the subtitle file"
+msgstr "Nem sikerült megnyitni a feliratfájlt"
+
+#. TRANSLATORS: a file's name, then why it could not be played.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{name} — {error}"
+msgstr "{name} — {error}"
+
+#: src/views/mainwindow.cpp
+msgid "Add to Playlist"
+msgstr "Hozzáadás a lejátszási listához"
+
+#: src/views/mainwindow.cpp
+msgid "Open Video"
+msgstr "Videó megnyitása"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Videos and audio ({patterns})"
+msgstr "Videók és hangfájlok ({patterns})"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "All files (*)"
+msgstr "Minden fájl (*)"
+
+#: src/views/mainwindow.cpp
+msgid "Add Subtitle File"
+msgstr "Feliratfájl hozzáadása"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "Subtitles (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+msgstr "Feliratok (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+
+#. TRANSLATORS: no subtitles shown.
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Off"
+msgstr "Kikapcsolva"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Add Subtitle File…"
+msgstr "Feliratfájl hozzáadása…"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitle Timing"
+msgstr "Felirat időzítése"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Earlier"
+msgstr "Megjelenítés korábban"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Later"
+msgstr "Megjelenítés később"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Reset ({delay})"
+msgstr "Visszaállítás ({delay})"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "No Audio Tracks"
+msgstr "Nincsenek hangsávok"
+
+#. TRANSLATORS: the normal playback speed.
+#: src/views/mainwindow.cpp
+msgid "Normal"
+msgstr "Normál"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+#, python-brace-format
+msgid "Chapter {number}"
+msgstr "{number}. fejezet"
+
+#: src/views/mainwindow.cpp
+msgid "About Video Player"
+msgstr "A Videólejátszó névjegye"
+
+#: src/views/mainwindow.cpp
+msgid "Settings…"
+msgstr "Beállítások…"
+
+#: src/views/mainwindow.cpp
+msgid "Hide Video Player"
+msgstr "A Videólejátszó elrejtése"
+
+#: src/views/mainwindow.cpp
+msgid "Quit Video Player"
+msgstr "Kilépés a Videólejátszóból"
+
+#: src/views/mainwindow.cpp
+msgid "File"
+msgstr "Fájl"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open File…"
+msgstr "Fájl megnyitása…"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open URL…"
+msgstr "URL megnyitása…"
+
+#: src/views/mainwindow.cpp
+msgid "Open Recent"
+msgstr "Előzmények megnyitása"
+
+#: src/views/mainwindow.cpp
+msgid "Clear Recent"
+msgstr "Előzmények törlése"
+
+#: src/views/mainwindow.cpp
+msgid "Show in Files"
+msgstr "Megjelenítés a Fájlokban"
+
+#: src/views/mainwindow.cpp
+msgid "Take Screenshot"
+msgstr "Képernyőkép készítése"
+
+#: src/views/mainwindow.cpp
+msgid "Close Window"
+msgstr "Ablak bezárása"
+
+#: src/views/mainwindow.cpp
+msgid "Previous"
+msgstr "Előző"
+
+#: src/views/mainwindow.cpp
+msgid "Next"
+msgstr "Következő"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Speed"
+msgstr "Sebesség"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Chapters"
+msgstr "Fejezetek"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Repeat"
+msgstr "Ismétlés"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "Nézet"
+
+#: src/views/mainwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Teljes képernyő"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "Minimalizálás"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "Maximalizálás"
+
+#: src/views/mainwindow.cpp
+msgid "Help"
+msgstr "Súgó"
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Playlist"
+msgstr "Eltávolítás a lejátszási listáról"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Resumed from {time}"
+msgstr "Folytatva innen: {time}"
+
+#: src/views/mainwindow.cpp
+msgid "End of playlist"
+msgstr "A lejátszási lista vége"
+
+#. TRANSLATORS: a jump such as "+10 s", then the time it lands on.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{seconds} s   {time}"
+msgstr "{sign}{seconds} mp   {time}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Volume {percent}%"
+msgstr "Hangerő: {percent}%"
+
+#: src/views/mainwindow.cpp
+msgid "Muted"
+msgstr "Némítva"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Speed {speed}"
+msgstr "Sebesség: {speed}"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitles off"
+msgstr "Feliratok kikapcsolva"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitles: {track}"
+msgstr "Felirat: {track}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Audio: {track}"
+msgstr "Hang: {track}"
+
+#. TRANSLATORS: a subtitle delay such as "+100 ms".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{milliseconds} ms"
+msgstr "{sign}{milliseconds} ms"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitle delay {delay}"
+msgstr "Felirat késleltetése: {delay}"
+
+#: src/views/pages.cpp
+msgid "Drop a Video Here"
+msgstr "Húzzon ide egy videót"
+
+#: src/views/pages.cpp
+msgid "Or open a file or a web address to start watching."
+msgstr "Vagy nyisson meg egy fájlt vagy webcímet a lejátszáshoz."
+
+#: src/views/pages.cpp
+msgid "Recent"
+msgstr "Előzmények"
+
+#: src/views/pages.cpp
+msgid "Clear"
+msgstr "Törlés"
+
+#: src/views/pages.cpp
+msgid "Unable to Play This File"
+msgstr "Ez a fájl nem játszható le"
+
+#: src/views/pages.cpp
+msgid "Open Another File…"
+msgstr "Másik fájl megnyitása…"
+
+#: src/views/pages.cpp
+msgid "Next File"
+msgstr "Következő fájl"
+
+#: src/views/sidepanel.cpp
+msgid "Timing"
+msgstr "Időzítés"
+
+#: src/views/sidepanel.cpp
+msgid "Tracks"
+msgstr "Sávok"
+
+#: src/views/sidepanel.cpp
+msgid "Drop files here to add them."
+msgstr "Húzza ide a fájlokat a hozzáadáshoz."
+
+#: src/views/sidepanel.cpp
+msgid "Add Files…"
+msgstr "Fájlok hozzáadása…"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat Off"
+msgstr "Ismétlés kikapcsolva"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat One"
+msgstr "Egy ismétlése"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat All"
+msgstr "Összes ismétlése"
+
+#: src/views/sidepanel.cpp
+msgid "Options"
+msgstr "Beállítások"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Left"
+msgstr "Forgatás balra"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Right"
+msgstr "Forgatás jobbra"
+
+#: cutefish-video-player.desktop
+msgid "Play videos and other media files"
+msgstr "Videók és egyéb médiafájlok lejátszása"
+
+#: cutefish-video-player.desktop
+msgid "Video;Movie;Film;Player;Subtitles;"
+msgstr "Videó;Film;Lejátszó;Feliratok;"
