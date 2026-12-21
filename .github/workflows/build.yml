@@ -11,4 +11,4 @@ jobs:
     uses: cutefishos/.github/.github/workflows/build.yml@main
     with:
       dependencies: icons cutefish-toolkit
-      packages: libmpv-dev
+      packages: libmpv-dev ffmpeg
