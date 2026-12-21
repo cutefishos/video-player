@@ -186,6 +186,15 @@ TEST_F(UiTest, EmptyWindowScrollsRecentFiles)
     const double bottom = page->scrollPosition().y;
     const double snapped = std::round(bottom * scale) / scale;
     EXPECT_DOUBLE_EQ(card.bottom(), 320 - 24 + (bottom - snapped));
+
+    ui::Window& window = m_window->window();
+    const ui::PointF row{card.x + card.width / 2, card.bottom() - 64};
+    ui::TestInput::touchDown(window, 1, row, 1000);
+    ui::TestInput::touchMotion(window, 1, {row.x, row.y + 40}, 1040);
+    ui::TestInput::touchUp(window, 1, 1100);
+    window.grab();
+    EXPECT_LT(page->scrollPosition().y, bottom);
+    EXPECT_FALSE(m_window->hasMedia());
 }
 
 TEST_F(UiTest, PlaybackLayout)

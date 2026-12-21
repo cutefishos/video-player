@@ -121,6 +121,7 @@ SeekBar::SeekBar(MainWindow& owner)
     : m_owner(owner)
     , m_preview(addChild<Preview>())
 {
+    setTouchBehavior(TouchBehavior::Drag);
     setTracksHover(true);
     m_preview->setVisible(false);
     m_trackHeight.onUpdate = [this] { requestPaint(); };
@@ -301,6 +302,7 @@ VolumeControl::VolumeControl(MainWindow& owner)
     : m_owner(owner)
     , m_mute(addChild<views::ControlButton>("volume-high"))
 {
+    setTouchBehavior(TouchBehavior::Drag);
     m_mute->setName("muteButton");
     m_mute->onClicked = [this] { m_owner.toggleMute(); };
 }

@@ -302,6 +302,7 @@ public:
         , m_title(views::addLabel(this, {}, 0, white()))
         , m_duration(views::addLabel(this, {}, 0, white(0.55)))
     {
+        setTouchBehavior(TouchBehavior::HoldToDrag);
         m_play->setColor(white());
         m_title->setElide(Label::Elide::Middle);
         views::setTabular(m_number);
@@ -385,12 +386,15 @@ protected:
         if (!m_panel.m_dragging && std::abs(y - m_pressY) < 6)
             return;
         m_panel.setDragging(true);
-        m_panel.rowDragged(m_row, y);
+        if (event.device != PointerDevice::TouchScreen)
+            m_panel.rowDragged(m_row, y);
     }
 
-    void pointerRelease(const PointerEvent&) override
+    void pointerRelease(const PointerEvent& event) override
     {
         m_pressed = false;
+        if (m_panel.m_dragging && event.device == PointerDevice::TouchScreen && window()->pointerInside())
+            m_panel.rowDragged(m_row, mapToWindow(event.position).y);
         m_panel.setDragging(false);
     }
 
