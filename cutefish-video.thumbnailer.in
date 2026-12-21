@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/cutefish-video-thumbnailer
+Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/cutefish-video-thumbnailer %i %o %s
+MimeType=video/mp4;video/x-m4v;video/quicktime;video/x-matroska;video/webm;video/x-msvideo;video/mpeg;video/mp2t;video/3gpp;video/3gpp2;video/ogg;video/x-ms-wmv;video/x-flv;

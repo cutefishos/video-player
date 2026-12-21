@@ -8,10 +8,12 @@ previews, behind overlay controls that hide while the video plays.
 
 ## Dependencies
 
-Video Player uses cutefish-toolkit, libmpv and ICU.
+Video Player uses cutefish-toolkit, libmpv and ICU. Its file thumbnailer
+uses FFmpeg and libpng.
 
 ```sh
-sudo apt install cmake pkg-config libmpv-dev libicu-dev libgtest-dev
+sudo apt install cmake pkg-config libmpv-dev libicu-dev libgtest-dev \
+    libavformat-dev libavcodec-dev libavutil-dev libswscale-dev libpng-dev
 ```
 
 The tests make their sample clips with `ffmpeg`.

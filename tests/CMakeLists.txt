@@ -20,6 +20,8 @@ add_executable(video-player-media-tests
     media_test.cpp
 )
 target_link_libraries(video-player-media-tests PRIVATE player-backend GTest::gtest)
+target_compile_definitions(video-player-media-tests PRIVATE VIDEO_THUMBNAILER="$<TARGET_FILE:cutefish-video-thumbnailer>")
+add_dependencies(video-player-media-tests cutefish-video-thumbnailer)
 gtest_discover_tests(video-player-media-tests DISCOVERY_TIMEOUT 30 PROPERTIES TIMEOUT 120)
 
 add_executable(video-player-capture capture.cpp)

@@ -12,6 +12,7 @@
 #include "base/event_loop.h"
 #include "base/file.h"
 #include "base/paths.h"
+#include "base/process.h"
 #include "ui/bitmap.h"
 
 #include <gtest/gtest.h>
@@ -125,6 +126,17 @@ protected:
     static std::string path(const std::string& name) { return (fs::path(s_dir->path()) / name).string(); }
     static std::string clip() { return urls::fromLocalFile(path("clip.mkv")); }
 
+    int thumbnail(const std::string& file, const std::string& size = "128")
+    {
+        fs::remove(path("thumbnail.png"));
+        int status = -1;
+        base::Process process(&m_loop);
+        process.onFinished = [&](int code, bool crashed) { status = crashed ? -1 : code; };
+        EXPECT_TRUE(process.start(VIDEO_THUMBNAILER, {file, path("thumbnail.png"), size}));
+        EXPECT_TRUE(process.waitForFinished(10s));
+        return status;
+    }
+
     bool waitFor(auto done, std::chrono::milliseconds timeout = 5s) { return ::waitFor(m_loop, done, timeout); }
 
     // Waits for the next fileLoaded of player.
@@ -139,6 +151,49 @@ protected:
     static inline base::file::TemporaryDirectory* s_dir = nullptr;
     static inline bool s_made = false;
 };
+
+TEST_F(MediaTest, FileThumbnailSkipsBlackIntro)
+{
+    const auto file = path("black intro.mp4");
+    for (const int fps : {10, 30, 60}) {
+        SCOPED_TRACE(fps);
+        const std::string rate = std::to_string(fps);
+        ASSERT_TRUE(ffmpeg({"-f", "lavfi", "-i", "color=black:size=320x180:rate=" + rate + ":duration=2",
+                            "-f", "lavfi", "-i", "testsrc2=size=320x180:rate=" + rate + ":duration=3",
+                            "-filter_complex", "concat=n=2:v=1:a=0", "-c:v", "libx264", "-g", "600",
+                            "-sc_threshold", "0", file}));
+        ASSERT_EQ(thumbnail(file), 0);
+        const auto image = ui::Bitmap::decodeFile(path("thumbnail.png"));
+        EXPECT_EQ(image.width(), 128);
+        EXPECT_EQ(image.height(), 72);
+        EXPECT_GT(litSamples(image), 20);
+    }
+}
+
+TEST_F(MediaTest, FileThumbnailUsesDisplayAspectAndRotation)
+{
+    const auto file = path("short.mp4");
+    ASSERT_TRUE(ffmpeg({"-f", "lavfi", "-i", "color=black:size=160x120:duration=0.04",
+                        "-vf", "drawbox=0:0:80:60:red:fill,setsar=3/2", "-c:v", "libx264", file}));
+    const auto rotated = path("portrait.mov");
+    ASSERT_TRUE(ffmpeg({"-display_rotation", "90", "-i", file, "-c", "copy", rotated}));
+    ASSERT_EQ(thumbnail(rotated), 0);
+    const auto image = ui::Bitmap::decodeFile(path("thumbnail.png"));
+    ASSERT_EQ(image.width(), 64);
+    ASSERT_EQ(image.height(), 128);
+    EXPECT_GT((image.pixel(10, 110) >> 16) & 255, 200u);
+    EXPECT_LT((image.pixel(10, 10) >> 16) & 255, 30u);
+}
+
+TEST_F(MediaTest, FileThumbnailRejectsPlaylistsBrokenFilesAndExcessiveSizes)
+{
+    const auto list = path("playlist.mp4");
+    std::ofstream(list) << "ffconcat version 1.0\nfile clip.mkv\n";
+    EXPECT_EQ(thumbnail(list), 1);
+    EXPECT_EQ(thumbnail(path("embedded.srt")), 1);
+    EXPECT_EQ(thumbnail(path("clip.mkv"), "1000000"), 1);
+    EXPECT_FALSE(fs::exists(path("thumbnail.png")));
+}
 
 TEST_F(MediaTest, LoadsTracksAndChapters)
 {

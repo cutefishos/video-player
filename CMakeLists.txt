@@ -15,6 +15,14 @@ find_package(CutefishToolkit REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(Mpv REQUIRED IMPORTED_TARGET mpv>=2.0)
 pkg_check_modules(ICU REQUIRED IMPORTED_TARGET icu-uc icu-i18n)
+pkg_check_modules(FFmpeg REQUIRED IMPORTED_TARGET libavformat libavcodec libavutil libswscale)
+find_package(PNG REQUIRED)
+
+add_executable(cutefish-video-thumbnailer src/filethumbnailer.cpp)
+target_link_libraries(cutefish-video-thumbnailer PRIVATE PkgConfig::FFmpeg PNG::PNG)
+install(TARGETS cutefish-video-thumbnailer RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
+configure_file(cutefish-video.thumbnailer.in cutefish-video.thumbnailer @ONLY)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/cutefish-video.thumbnailer DESTINATION ${CMAKE_INSTALL_DATADIR}/thumbnailers)
 
 add_library(player-backend STATIC
     src/application.cpp
