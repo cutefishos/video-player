@@ -182,7 +182,10 @@ TEST_F(UiTest, EmptyWindowScrollsRecentFiles)
     wait(30ms);
     m_window->window().grab();
     const ui::RectF card = windowRect(list);
-    EXPECT_EQ(card.y + card.height, 320 - 24);
+    const double scale = m_window->window().scale();
+    const double bottom = page->scrollPosition().y;
+    const double snapped = std::round(bottom * scale) / scale;
+    EXPECT_DOUBLE_EQ(card.bottom(), 320 - 24 + (bottom - snapped));
 }
 
 TEST_F(UiTest, PlaybackLayout)
