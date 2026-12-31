@@ -17,6 +17,7 @@
 
 #include <chrono>
 #include <cmath>
+#include <string_view>
 
 using namespace cutefish;
 using namespace cutefish::ui;
@@ -27,6 +28,16 @@ static const base::LogCategory cfVideo("cutefish.videoplayer.video", base::LogLe
 static void* procAddress(void*, const char* name)
 {
     return Subsurface::getProcAddress(name);
+}
+
+// Of the current context.
+static bool isGles2()
+{
+    using GetString = const unsigned char* (*)(unsigned int);
+    constexpr unsigned int glVersion = 0x1F02;
+    static const auto getString = reinterpret_cast<GetString>(Subsurface::getProcAddress("glGetString"));
+    const unsigned char* version = getString ? getString(glVersion) : nullptr;
+    return version && std::string_view(reinterpret_cast<const char*>(version)).starts_with("OpenGL ES 2");
 }
 
 VideoSurface::VideoSurface(Player& player, Window* window)
@@ -101,6 +112,10 @@ void VideoSurface::run()
         fail();
         return;
     }
+    // mpv reads the chroma of a frame shared without a copy from the wrong
+    // channel on GLES 2.
+    if (isGles2())
+        mpv_set_option_string(m_handle->mpv, "hwdec", "auto-copy-safe");
     mpv_opengl_init_params glParams{procAddress, nullptr};
     mpv_render_param display{MPV_RENDER_PARAM_INVALID, nullptr};
     // Lets hardware decoders hand frames to GL without a copy.
