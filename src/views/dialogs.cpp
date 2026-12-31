@@ -233,7 +233,7 @@ private:
     static double childHeight(const View* child, double width)
     {
         if (child->name() == "sectionLabel")
-            return child->sizeHint().height;
+            return child->heightForWidth(std::max(0.0, width - 32));
         return child->heightForWidth(width);
     }
 
