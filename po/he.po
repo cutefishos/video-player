@@ -1,0 +1,663 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-video-player\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-13 16:33+0800\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/player.cpp
+msgid "mpv could not be started"
+msgstr "לא ניתן להפעיל את mpv"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing a video"
+msgstr "סרטון מתנגן"
+
+#: src/sleepinhibitor.cpp src/views/dialogs.cpp src/views/mainwindow.cpp
+#: cutefish-video-player.desktop
+msgid "Video Player"
+msgstr "נגן וידאו"
+
+#: src/sleepinhibitor.cpp
+msgid "Playing audio"
+msgstr "שמע מתנגן"
+
+#. TRANSLATORS: a track's own title, then its language.
+#: src/tracks.cpp
+#, python-brace-format
+msgid "{title} ({language})"
+msgstr "{title} ({language})"
+
+#: src/tracks.cpp
+#, python-brace-format
+msgid "Track {number}"
+msgstr "רצועה {number}"
+
+#: src/views/controlbar.cpp
+msgid "Unmute"
+msgstr "ביטול השתקה"
+
+#: src/views/controlbar.cpp src/views/dialogs.cpp
+msgid "Mute"
+msgstr "השתקה"
+
+#: src/views/controlbar.cpp
+msgid "Back 10 Seconds"
+msgstr "חזרה 10 שניות"
+
+#: src/views/controlbar.cpp
+msgid "Forward 10 Seconds"
+msgstr "דילוג 10 שניות קדימה"
+
+#: src/views/controlbar.cpp
+msgid "Playlist, Tracks and Playback"
+msgstr "רשימת נגינה, רצועות ונגינה"
+
+#: src/views/controlbar.cpp
+msgid "Play Again"
+msgstr "נגינה חוזרת"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Play"
+msgstr "נגינה"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Pause"
+msgstr "השהיה"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Exit Full Screen"
+msgstr "יציאה ממסך מלא"
+
+#: src/views/controlbar.cpp src/views/mainwindow.cpp
+msgid "Full Screen"
+msgstr "מסך מלא"
+
+#: src/views/dialogs.cpp
+msgid "Open URL"
+msgstr "פתיחת כתובת"
+
+#: src/views/dialogs.cpp
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/views/dialogs.cpp
+msgid "Open"
+msgstr "פתיחה"
+
+#: src/views/dialogs.cpp
+msgid "Plays videos with subtitles and playlists."
+msgstr "נגינת סרטונים עם כתוביות ורשימות נגינה."
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Media Info"
+msgstr "פרטי המדיה"
+
+#. TRANSLATORS: a bit rate in kilobits per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} kb/s"
+msgstr "{rate} קילוביט לשנייה"
+
+#: src/views/dialogs.cpp
+msgid "Location"
+msgstr "מיקום"
+
+#: src/views/dialogs.cpp
+msgid "Format"
+msgstr "תבנית"
+
+#: src/views/dialogs.cpp
+msgid "Size"
+msgstr "גודל"
+
+#: src/views/dialogs.cpp
+msgid "Duration"
+msgstr "משך"
+
+#: src/views/dialogs.cpp
+msgid "Video"
+msgstr "וידאו"
+
+#: src/views/dialogs.cpp
+msgid "Codec"
+msgstr "קודק"
+
+#: src/views/dialogs.cpp
+msgid "Resolution"
+msgstr "רזולוציה"
+
+#. TRANSLATORS: a picture's width and height in pixels.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{width} × {height}"
+msgstr "{width} × {height}"
+
+#: src/views/dialogs.cpp
+msgid "Frame rate"
+msgstr "קצב תמוניות"
+
+#. TRANSLATORS: a frame rate in frames per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} fps"
+msgstr "{rate} תמוניות לשנייה"
+
+#: src/views/dialogs.cpp
+msgid "Bit rate"
+msgstr "קצב סיביות"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Audio"
+msgstr "שמע"
+
+#: src/views/dialogs.cpp
+msgid "Channels"
+msgstr "ערוצים"
+
+#: src/views/dialogs.cpp
+msgid "Sample rate"
+msgstr "קצב דגימה"
+
+#. TRANSLATORS: a sample rate in hertz.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} Hz"
+msgstr "{rate} הרץ"
+
+#: src/views/dialogs.cpp
+msgid "Settings"
+msgstr "הגדרות"
+
+#. TRANSLATORS: follow the language the desktop is shown in.
+#: src/views/dialogs.cpp
+msgid "Display Language"
+msgstr "שפת התצוגה"
+
+#: src/views/dialogs.cpp
+msgid "Small"
+msgstr "קטן"
+
+#: src/views/dialogs.cpp
+msgid "Medium"
+msgstr "בינוני"
+
+#: src/views/dialogs.cpp
+msgid "Large"
+msgstr "גדול"
+
+#: src/views/dialogs.cpp
+msgid "Extra Large"
+msgstr "גדול מאוד"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playback"
+msgstr "נגינה"
+
+#: src/views/dialogs.cpp
+msgid "Resume where you left off"
+msgstr "המשך ממקום העצירה"
+
+#: src/views/dialogs.cpp
+msgid "Play the other videos in the folder"
+msgstr "נגינת שאר הסרטונים בתיקייה"
+
+#: src/views/dialogs.cpp
+msgid "Audio language"
+msgstr "שפת השמע"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Subtitles"
+msgstr "כתוביות"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle language"
+msgstr "שפת הכתוביות"
+
+#: src/views/dialogs.cpp
+msgid "Subtitle size"
+msgstr "גודל הכתוביות"
+
+#: src/views/dialogs.cpp
+msgid "Screenshots"
+msgstr "צילומי מסך"
+
+#: src/views/dialogs.cpp
+msgid "Save to"
+msgstr "שמירה ב־"
+
+#: src/views/dialogs.cpp
+msgid "Change…"
+msgstr "שינוי…"
+
+#: src/views/dialogs.cpp
+msgid "Save Screenshots To"
+msgstr "שמירת צילומי מסך ב־"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Keyboard Shortcuts"
+msgstr "קיצורי מקשים"
+
+#: src/views/dialogs.cpp
+msgid "Play or pause"
+msgstr "נגינה או השהיה"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 5 seconds"
+msgstr "דילוג 5 שניות אחורה או קדימה"
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 30 seconds"
+msgstr "דילוג 30 שניות אחורה או קדימה"
+
+#: src/views/dialogs.cpp
+msgid "Go to the start or the end"
+msgstr "מעבר להתחלה או לסוף"
+
+#: src/views/dialogs.cpp
+msgid "Slower, faster, normal speed"
+msgstr "האטה, האצה, מהירות רגילה"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next frame"
+msgstr "התמונית הקודמת או הבאה"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next chapter"
+msgstr "הפרק הקודם או הבא"
+
+#: src/views/dialogs.cpp
+msgid "Previous or next file"
+msgstr "הקובץ הקודם או הבא"
+
+#: src/views/dialogs.cpp
+msgid "Sound and Subtitles"
+msgstr "שמע וכתוביות"
+
+#: src/views/dialogs.cpp
+msgid "Volume up or down"
+msgstr "הגברה או הנמכה של עוצמת השמע"
+
+#: src/views/dialogs.cpp
+msgid "Next audio track"
+msgstr "רצועת השמע הבאה"
+
+#: src/views/dialogs.cpp
+msgid "Next or previous subtitle"
+msgstr "הכתובית הבאה או הקודמת"
+
+#: src/views/dialogs.cpp
+msgid "Show or hide subtitles"
+msgstr "הצגה או הסתרה של כתוביות"
+
+#: src/views/dialogs.cpp
+msgid "Subtitles earlier or later"
+msgstr "הקדמה או דחייה של הכתוביות"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Window"
+msgstr "חלון"
+
+#: src/views/dialogs.cpp
+msgid "Full screen"
+msgstr "מסך מלא"
+
+#. TRANSLATORS: key names stay as they are.
+#: src/views/dialogs.cpp
+msgid "F, F11, double-click"
+msgstr "‏F, F11, לחיצה כפולה"
+
+#: src/views/dialogs.cpp
+msgid "Leave full screen"
+msgstr "יציאה ממסך מלא"
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Playlist"
+msgstr "רשימת נגינה"
+
+#: src/views/dialogs.cpp
+msgid "Open a file"
+msgstr "פתיחת קובץ"
+
+#: src/views/dialogs.cpp
+msgid "Open a URL"
+msgstr "פתיחת כתובת"
+
+#: src/views/dialogs.cpp
+msgid "Take a screenshot"
+msgstr "צילום מסך"
+
+#: src/views/dialogs.cpp
+msgid "Media info"
+msgstr "פרטי המדיה"
+
+#: src/views/dialogs.cpp
+msgid "Keyboard shortcuts"
+msgstr "קיצורי מקשים"
+
+#: src/views/dialogs.cpp
+msgid "Close"
+msgstr "סגירה"
+
+#: src/views/mainwindow.cpp
+msgid "Drop to Play"
+msgstr "גרירה לכאן לנגינה"
+
+#: src/views/mainwindow.cpp
+msgid "Screenshot saved"
+msgstr "צילום המסך נשמר"
+
+#: src/views/mainwindow.cpp
+msgid "Show"
+msgstr "הצגה"
+
+#: src/views/mainwindow.cpp
+msgid "Could not save the screenshot"
+msgstr "שמירת צילום המסך נכשלה"
+
+#: src/views/mainwindow.cpp
+msgid "Could not open the subtitle file"
+msgstr "פתיחת קובץ הכתוביות נכשלה"
+
+#. TRANSLATORS: a file's name, then why it could not be played.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{name} — {error}"
+msgstr "{name} — {error}"
+
+#: src/views/mainwindow.cpp
+msgid "Add to Playlist"
+msgstr "הוספה לרשימת הנגינה"
+
+#: src/views/mainwindow.cpp
+msgid "Open Video"
+msgstr "פתיחת סרטון"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Videos and audio ({patterns})"
+msgstr "סרטונים ושמע ({patterns})"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "All files (*)"
+msgstr "כל הקבצים (*)"
+
+#: src/views/mainwindow.cpp
+msgid "Add Subtitle File"
+msgstr "הוספת קובץ כתוביות"
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "Subtitles (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+msgstr "כתוביות (*.srt *.ass *.ssa *.vtt *.sub *.idx *.sup *.smi)"
+
+#. TRANSLATORS: no subtitles shown.
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Off"
+msgstr "כבוי"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Add Subtitle File…"
+msgstr "הוספת קובץ כתוביות…"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitle Timing"
+msgstr "תזמון כתוביות"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Earlier"
+msgstr "הצגה מוקדמת יותר"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Show Later"
+msgstr "הצגה מאוחרת יותר"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Reset ({delay})"
+msgstr "איפוס ({delay})"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "No Audio Tracks"
+msgstr "אין רצועות שמע"
+
+#. TRANSLATORS: the normal playback speed.
+#: src/views/mainwindow.cpp
+msgid "Normal"
+msgstr "רגיל"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+#, python-brace-format
+msgid "Chapter {number}"
+msgstr "פרק {number}"
+
+#: src/views/mainwindow.cpp
+msgid "About Video Player"
+msgstr "על נגן הווידאו"
+
+#: src/views/mainwindow.cpp
+msgid "Settings…"
+msgstr "הגדרות…"
+
+#: src/views/mainwindow.cpp
+msgid "Hide Video Player"
+msgstr "הסתרת נגן הווידאו"
+
+#: src/views/mainwindow.cpp
+msgid "Quit Video Player"
+msgstr "יציאה מנגן הווידאו"
+
+#: src/views/mainwindow.cpp
+msgid "File"
+msgstr "קובץ"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open File…"
+msgstr "פתיחת קובץ…"
+
+#: src/views/mainwindow.cpp src/views/pages.cpp
+msgid "Open URL…"
+msgstr "פתיחת כתובת…"
+
+#: src/views/mainwindow.cpp
+msgid "Open Recent"
+msgstr "פתיחת קובץ אחרון"
+
+#: src/views/mainwindow.cpp
+msgid "Clear Recent"
+msgstr "ניקוי רשימת האחרונים"
+
+#: src/views/mainwindow.cpp
+msgid "Show in Files"
+msgstr "הצגה בקבצים"
+
+#: src/views/mainwindow.cpp
+msgid "Take Screenshot"
+msgstr "צילום מסך"
+
+#: src/views/mainwindow.cpp
+msgid "Close Window"
+msgstr "סגירת חלון"
+
+#: src/views/mainwindow.cpp
+msgid "Previous"
+msgstr "הקודם"
+
+#: src/views/mainwindow.cpp
+msgid "Next"
+msgstr "הבא"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Speed"
+msgstr "מהירות"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Chapters"
+msgstr "פרקים"
+
+#: src/views/mainwindow.cpp src/views/sidepanel.cpp
+msgid "Repeat"
+msgstr "חזרה"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "תצוגה"
+
+#: src/views/mainwindow.cpp
+msgid "Enter Full Screen"
+msgstr "מעבר למסך מלא"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "מזעור"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "שינוי גודל"
+
+#: src/views/mainwindow.cpp
+msgid "Help"
+msgstr "עזרה"
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Playlist"
+msgstr "הסרה מרשימת הנגינה"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Resumed from {time}"
+msgstr "הנגינה התחדשה מ־{time}"
+
+#: src/views/mainwindow.cpp
+msgid "End of playlist"
+msgstr "סוף רשימת הנגינה"
+
+#. TRANSLATORS: a jump such as "+10 s", then the time it lands on.
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{seconds} s   {time}"
+msgstr "{sign}{seconds} שנ׳   {time}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Volume {percent}%"
+msgstr "עוצמת שמע {percent}%"
+
+#: src/views/mainwindow.cpp
+msgid "Muted"
+msgstr "מושתק"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Speed {speed}"
+msgstr "מהירות {speed}"
+
+#: src/views/mainwindow.cpp
+msgid "Subtitles off"
+msgstr "הכתוביות כבויות"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitles: {track}"
+msgstr "כתוביות: {track}"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Audio: {track}"
+msgstr "שמע: {track}"
+
+#. TRANSLATORS: a subtitle delay such as "+100 ms".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{sign}{milliseconds} ms"
+msgstr "{sign}{milliseconds} אלפיות שנייה"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Subtitle delay {delay}"
+msgstr "השהיית כתוביות {delay}"
+
+#: src/views/pages.cpp
+msgid "Drop a Video Here"
+msgstr "גרירת סרטון לכאן"
+
+#: src/views/pages.cpp
+msgid "Or open a file or a web address to start watching."
+msgstr "אפשר גם לפתוח קובץ או כתובת אינטרנט כדי להתחיל לצפות."
+
+#: src/views/pages.cpp
+msgid "Recent"
+msgstr "אחרונים"
+
+#: src/views/pages.cpp
+msgid "Clear"
+msgstr "ניקוי"
+
+#: src/views/pages.cpp
+msgid "Unable to Play This File"
+msgstr "לא ניתן לנגן את הקובץ הזה"
+
+#: src/views/pages.cpp
+msgid "Open Another File…"
+msgstr "פתיחת קובץ אחר…"
+
+#: src/views/pages.cpp
+msgid "Next File"
+msgstr "הקובץ הבא"
+
+#: src/views/sidepanel.cpp
+msgid "Timing"
+msgstr "תזמון"
+
+#: src/views/sidepanel.cpp
+msgid "Tracks"
+msgstr "רצועות"
+
+#: src/views/sidepanel.cpp
+msgid "Drop files here to add them."
+msgstr "גרירת קבצים לכאן להוספה."
+
+#: src/views/sidepanel.cpp
+msgid "Add Files…"
+msgstr "הוספת קבצים…"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat Off"
+msgstr "ללא חזרה"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat One"
+msgstr "חזרה על פריט אחד"
+
+#: src/views/sidepanel.cpp
+msgid "Repeat All"
+msgstr "חזרה על הכול"
+
+#: src/views/sidepanel.cpp
+msgid "Options"
+msgstr "אפשרויות"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Left"
+msgstr "סיבוב שמאלה"
+
+#: src/views/sidepanel.cpp
+msgid "Rotate Right"
+msgstr "סיבוב ימינה"
+
+#: cutefish-video-player.desktop
+msgid "Play videos and other media files"
+msgstr "נגינת סרטונים וקובצי מדיה נוספים"
+
+#: cutefish-video-player.desktop
+msgid "Video;Movie;Film;Player;Subtitles;"
+msgstr "וידאו;סרטון;סרט;נגן;כתוביות;"
